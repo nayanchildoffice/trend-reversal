@@ -1,0 +1,52 @@
+# Trend Intelligence - professional theme (light default; users can switch to dark from the ⋮ menu > Settings)
+[theme]
+base = "light"
+primaryColor = "#1D4ED8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F6FB"
+textColor = "#0F172A"
+linkColor = "#1D4ED8"
+font = "'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif"
+headingFont = "'Segoe UI Semibold', 'Segoe UI', Inter, Roboto, sans-serif"
+baseRadius = "0.55rem"
+buttonRadius = "0.45rem"
+borderColor = "#E2E8F0"
+showWidgetBorder = true
+showSidebarBorder = true
+dataframeBorderColor = "#E2E8F0"
+dataframeHeaderBackgroundColor = "#EEF2F8"
+dataframeHeaderTextColor = "#1E293B"
+greenColor = "#15803D"
+redColor = "#B91C1C"
+metricValueFontSize = "1.45rem"
+metricValueFontWeight = 650
+chartCategoricalColors = ["#1D4ED8", "#0EA5E9", "#15803D", "#F59E0B", "#7C3AED", "#DC2626", "#0F766E", "#64748B"]
+
+[theme.sidebar]
+backgroundColor = "#0F1E3D"
+secondaryBackgroundColor = "#1A2C52"
+textColor = "#E2E8F0"
+borderColor = "#24385F"
+primaryColor = "#60A5FA"
+linkColor = "#93C5FD"
+
+[theme.light]
+primaryColor = "#1D4ED8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F6FB"
+textColor = "#0F172A"
+
+[theme.dark]
+primaryColor = "#60A5FA"
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#131D33"
+textColor = "#E2E8F0"
+borderColor = "#22314F"
+dataframeHeaderBackgroundColor = "#1A2742"
+dataframeHeaderTextColor = "#E2E8F0"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
